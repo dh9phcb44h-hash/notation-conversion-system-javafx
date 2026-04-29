@@ -1,0 +1,37 @@
+# Infix Expressions
+A + B * C
+A $ B + C
+( A + B ) $ C
+A @ B - C + D
+A * ( B + C $ D )
+( A + B ) * ( C + D )
+A ^ B ^ C
+A + ( B - ( C $ D ) )
+A && B || C
+A @ B && C || D
+A % B * C - D
+( A || B ) && ( C $ D )
+A ^ B && C @ D
+A @ ( B $ ( C * D ) )
+
+# Postfix Expressions
+A B + C *
+A B C $ +
+A B + C $
+A B C $ + D *
+A B && C || 
+A B C D $ + * @ 
+A B ^ C ^ 
+A B C $ - D + 
+A B % C * D -
+
+# Prefix Expressions
++ A * B C
+$ + A B C
+- @ A B + C D
++ A - B $ C D
+|| && A B C
+@ * A + B $ C D
+&& || A B $ C D
+@ A $ B * C D
+^ A && B C
